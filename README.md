@@ -1,168 +1,354 @@
+<!-- =====================================================
+     ISMAIL CHAFAI — GitHub Profile README
+     Palette: Cyan #00D9FF · Violet #7C3AED · Rose #F43F5E · Dark #0D1117
+     ===================================================== -->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ismail+Chafai+%F0%9F%91%8B;Full-Stack+%26+AI+Engineer;Building+MLOps+%26+Intelligent+Systems;Open+to+new+opportunities" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00D9FF,50:7C3AED,100:F43F5E&height=280&section=header&text=Ismail%20Chafai&fontSize=68&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=Full-Stack%20%E2%80%A2%20AI%20%26%20MLOps%20Engineer&descSize=22&descAlignY=66" alt="Ismail Chafai" />
+
+<a href="https://github.com/ismailchafai">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=820&height=60&lines=%F0%9F%91%8B+Hi%2C+I'm+Ismail+Chafai;%F0%9F%9A%80+Full-Stack+Developer+%7C+Spring+Boot+%26+FastAPI;%F0%9F%A4%96+Building+MLOps+%26+Multi-Agent+Systems;%F0%9F%A7%A0+LLM+%C2%B7+RAG+%C2%B7+Local+AI+Agents;%E2%98%B8%EF%B8%8F+Docker+%C2%B7+Kubernetes+%C2%B7+CI%2FCD;%F0%9F%92%BC+Open+to+new+opportunities" alt="Typing animation" />
+</a>
 
 <br/>
 
-**Full-Stack Developer • AI & MLOps Engineer • Software Craftsman**
+<img src="https://img.shields.io/badge/%F0%9F%93%8D_Marrakech-Morocco-F43F5E?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/%F0%9F%8E%93_Master-IA2I_FSTG-7C3AED?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/%F0%9F%9F%A2_Status-Open_to_work-00D9FF?style=for-the-badge&labelColor=0D1117" />
 
- Marrakech, Morocco ·   Master’s in Artificial Intelligence & Computer Engineering (IA2I)
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-chafaismail.netlify.app-00D9FF?style=for-the-badge&logo=netlify&logoColor=white)](https://chafaismail.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-chafaismail-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/chafaismail)
-[![Email](https://img.shields.io/badge/Email-ismailchafai7%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ismailchafai7@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ismailchafai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ismailchafai)
+<a href="https://chafaiismail.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=netlify&logoColor=0D1117" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/chafaiismail"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ismailchafai7@gmail.com"><img src="https://img.shields.io/badge/Email-F43F5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/ismailchafai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ismailchafai&label=Profile%20views&color=7C3AED&style=flat-square" alt="Views" />
+<img src="https://img.shields.io/github/followers/ismailchafai?label=Followers&style=flat-square&color=00D9FF&labelColor=0D1117" alt="Followers" />
+<img src="https://img.shields.io/github/stars/ismailchafai?label=Stars&style=flat-square&color=F43F5E&labelColor=0D1117&affiliations=OWNER&logo=github" alt="Stars" />
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
 
-### 🚀 About Me
+## 🧑‍💻 &nbsp;About Me
 
-I am a **versatile Full-Stack and AI Engineer** currently completing a Master’s degree in **Intelligence Artificielle et Ingénierie Informatique (IA2I)** at FSTG Marrakech (Université Cadi Ayyad).  
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I design and ship production-grade systems that combine modern web architectures with generative AI, RAG pipelines, recommendation engines and full MLOps platforms.  
+I'm a **Full-Stack and AI Engineer** with a **Master's in Artificial Intelligence & Software Engineering (IA2I)** and a **Bachelor's in Distributed Information Systems (SIR)** from **FSTG Marrakech**.
 
-I thrive in Agile environments, care deeply about clean architecture, observability and developer experience, and love turning complex ideas into reliable, scalable software.
+I design and ship systems that combine **modern web architectures** with **generative AI, RAG pipelines, recommendation engines and MLOps**, with a strong focus on clean architecture, observability and developer experience.
 
-**Currently focused on:**
-- Multi-agent MLOps platforms & asynchronous orchestration (Kafka)
-- RAG systems & local LLM integration (Ollama / Qwen)
-- Full-stack SaaS products (Next.js + FastAPI / Spring Boot)
-- Cloud-native deployments (Docker, Kubernetes, Helm, CI/CD)
+> 💡 *I turn complex ideas into reliable, scalable and well-documented software.*
 
----
+</td>
+<td width="42%" valign="top">
 
-### 🛠️ Tech Stack
+```yaml
+🧑 name:      Ismail Chafai
+💼 role:      Full-Stack · AI / MLOps
+📍 location:  Marrakech, Morocco 🇲🇦
+🎓 degree:    M.Sc. AI & Software Eng.
+🗣️ languages: Arabic (native)
+              French (B1) · English (B1)
+🤝 method:    Agile / Scrum
+🔭 now:       Seeking Full-Stack / AI roles
+```
 
-#### Languages
-![Java](https://img.shields.io/badge/Java-17%2F21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+</td>
+</tr>
+</table>
 
-#### Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
 
-#### Backend & APIs
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=fastapi&logoColor=white)
-
-#### AI / ML / MLOps
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-
-#### Databases & Messaging
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-
-#### DevOps & Cloud
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-#### Security & Auth
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OAuth2](https://img.shields.io/badge/OAuth2-000000?style=flat-square&logo=oauth&logoColor=white)
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,typescript,javascript,spring,fastapi,react,nextjs,angular,nodejs,postgres,mysql,mongodb,docker,kubernetes,aws,githubactions,linux,git,pytorch&perline=10" />
-</p>
-
----
-
-### 💼 Professional Experience
-
-**FSTG – Département Informatique** · *Stagiaire PPE Master – Full-Stack & MLOps Platform*  
-*Feb 2026 – Jun 2026 · Marrakech*  
-Designed and built a complete multi-agent MLOps platform covering ML project analysis, testing, artifact generation, deployment and monitoring.  
-Implemented asynchronous orchestration with Apache Kafka (7 workers + DLQ + exponential backoff), integrated a local LLM agent (Ollama / Qwen2.5-Coder) and delivered a Next.js 16 dashboard with Keycloak, PostgreSQL and MinIO.  
-
-**Stryve** · *Full-Stack Developer & AI Integration*  
-*Jul 2025 – Sep 2025 · Remote*  
-Contributed to a SaaS platform for intelligent chatbots. Designed RAG architectures with LangChain + FAISS, developed frontend features and Python/FastAPI + Laravel services, and handled containerization + AWS (EC2/S3/Bedrock) + GitHub Actions CI/CD.
-
-**Zynerator** · *Backend Developer & AI Integration*  
-*May 2025 – Jun 2025 · Remote*  
-Built an AI agent for code analysis and modification using local Ollama models. Integrated Spring Boot services with Angular/React frontends in an automated project generation pipeline.
-
-**AlloBaba** · *Full-Stack Developer (Licence Internship)*  
-*Apr 2024 – Jun 2024 · Marrakech*  
-Developed a full reservation management platform (apartments & vehicles) with Spring Boot REST API + Angular frontend, MySQL relational model and Cloudinary media management.
-
----
-
-### 🧩 Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| **Interview Prep SaaS** | Full-stack platform with CV analysis, personalized quiz generation and LLM-assisted evaluation | Next.js · TypeScript · Laravel · FastAPI · MySQL · Docker · GitLab CI |
-| **Hybrid Travel Recommender** | Neural Collaborative Filtering + ResNet50/CNN on TripAdvisor Marrakech dataset (MAE 0.389 · Precision@10 0.291) | Python · PyTorch · React · Spring Boot · MySQL |
-| **EmoLearn** | Android educational app that adapts content using Hugging Face models + ChatGPT API | Kotlin · Android Studio · Firebase · SQLite · Hugging Face |
-| **MLOps Multi-Agent Platform** | End-to-end platform reducing ML project production time from weeks to <10 minutes | FastAPI · Next.js · Kafka · Keycloak · Kubernetes · Prometheus/Grafana |
-
----
-
-### 📊 GitHub Analytics
+## 🔭 &nbsp;Current Focus
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ismailchafai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailchafai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+| 🤖 **MLOps & Agents** | 🧠 **LLM & RAG** | 🌐 **Full-Stack SaaS** | ☸️ **Cloud-Native** |
+|:--:|:--:|:--:|:--:|
+| Multi-agent platforms<br/>Async orchestration (Kafka) | Local LLMs (Ollama / Qwen)<br/>LangChain + FAISS | Next.js + FastAPI<br/>Spring Boot + Angular/React | Docker · Helm · K8s<br/>CI/CD · Prometheus · Grafana |
+
 </div>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
+
+## 🛠️ &nbsp;Tech Stack
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ismailchafai&theme=tokyonight&hide_border=true" />
+
+### 💬 Languages
+<img src="https://skillicons.dev/icons?i=java,py,ts,js,php,c,kotlin&perline=7" alt="Languages" />
+
+### 🎨 Front-End
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,tailwind,bootstrap,html,css&perline=7" alt="Front-end" />
+
+### ⚙️ Back-End & APIs
+<img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,laravel&perline=4" alt="Back-end" />
+
+### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase&perline=5" alt="Databases" />
+
+### 🚀 DevOps, Cloud & Monitoring
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,gitlab,git,github,linux,ubuntu,prometheus,grafana&perline=11" alt="DevOps" />
+
+### 🤖 AI / ML
+<img src="https://skillicons.dev/icons?i=pytorch&perline=1" alt="AI" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" />
+<img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" />
+<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/OAuth2%20%2F%20OIDC-7C3AED?style=for-the-badge&logo=openid&logoColor=white" />
+
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
 
-### 🎓 Education & Achievements
-
-- **Master’s – Intelligence Artificielle et Ingénierie Informatique (IA2I)** · FSTG Marrakech · 2024 – 2026  
-- **Licence – Systèmes Informatiques Répartis (SIR)** · FSTG Marrakech · 2023 – 2024  
-- **DEUST – Mathématiques et Informatique** · FSTG Marrakech · 2021 – 2023  
-
-**Highlights**
-- Distinguished Master’s thesis: multi-agent MLOps platform (production time reduced from weeks to <10 minutes)
-- AI Training Lead – Computer Science Club (CSC) FSTG Marrakech  
-- Participant – National Hackathon RamadanIA 2026 (Team Safari)
-
----
-
-### 📫 Let’s Connect
-
-I’m always open to interesting projects, collaborations, internships or full-time opportunities in **Full-Stack**, **AI Engineering** or **MLOps**.
-
-- 📧 **Email**: [ismailchafai7@gmail.com](mailto:ismailchafai7@gmail.com)  
-- 📱 **Phone**: +212 768 188 254  
-- 💼 **LinkedIn**: [linkedin.com/in/chafaismail](https://linkedin.com/in/chafaismail)  
-- 🌐 **Portfolio**: [chafaismail.netlify.app](https://chafaismail.netlify.app)  
-- 🐙 **GitHub**: [github.com/ismailchafai](https://github.com/ismailchafai)
-
----
+## 🏆 &nbsp;Key Achievements
 
 <div align="center">
 
-**“Building intelligent systems that scale.”**
+| | |
+|:--:|:--|
+| 🥇 | **Distinguished Master's thesis**: multi-agent MLOps platform, ML deployment lead time reportedly cut from **weeks to under 10 minutes** |
+| ⚡ | **Kafka** orchestration with **7 workers**, **Dead Letter Queue** and **exponential backoff** |
+| 🧠 | Local **LLM agent** (Ollama / Qwen2.5-Coder) analyzing ML projects across an **8-axis** engine |
+| 🎯 | Hybrid recommender (NCF + ResNet50) on **21,788 reviews**: **MAE 0.389** · **Precision@10 0.291** |
+| 👨‍🏫 | **Head of AI Training**, CSC AI Cell (FSTG): ML & GenAI hands-on workshops |
+| 🏁 | **RamadanIA 2026** national hackathon, Team *Safari* |
 
-<img src="https://komarev.com/ghpvc/?username=ismailchafai&style=flat-square&color=00D9FF" alt="Profile views" />
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
+
+## 🚀 &nbsp;Featured Projects
+
+### 🧠 Multi-Agent MLOps Platform &nbsp;<sub>· Master's thesis (PFE)</sub>
+
+```mermaid
+flowchart LR
+    A([📦 ML Project]) --> B[🔍 LLM Analysis<br/>Ollama · 8 axes]
+    B --> C[🧪 Tests]
+    C --> D[📑 Artifact<br/>Generation]
+    D --> E[🐳 Docker · Helm<br/>Kubernetes]
+    E --> F[📈 Monitoring<br/>Prometheus · Grafana]
+
+    K{{Apache Kafka<br/>7 workers · DLQ · backoff}} -.orchestrates.-> B
+    K -.orchestrates.-> C
+    K -.orchestrates.-> D
+
+    style A fill:#00D9FF,stroke:#0D1117,color:#0D1117
+    style B fill:#7C3AED,stroke:#0D1117,color:#fff
+    style C fill:#7C3AED,stroke:#0D1117,color:#fff
+    style D fill:#7C3AED,stroke:#0D1117,color:#fff
+    style E fill:#F43F5E,stroke:#0D1117,color:#fff
+    style F fill:#F43F5E,stroke:#0D1117,color:#fff
+    style K fill:#231F20,stroke:#00D9FF,color:#fff
+```
+
+**Dashboard:** Next.js 16 + TypeScript · **APIs:** FastAPI · **Auth:** Keycloak (OIDC/JWT) · **Data:** PostgreSQL + MinIO
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Keycloak](https://img.shields.io/badge/-Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 AI Interview Prep Platform
+**SaaS Full-Stack & AI**
+
+Analyzes **PDF resumes**, generates **personalized quizzes**, and offers **LLM-assisted evaluation**.
+
+- Next.js · Laravel · Python/FastAPI
+- **3 independent GitLab CI/CD pipelines** with isolated Docker runners
+- Deployed to Netlify & GitLab Container Registry
+
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/-GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🌍 Hybrid Travel Recommender
+**Deep Learning · Marrakech tourism**
+
+**NCF + ResNet50/CNN**, served via a Spring Boot API and a React UI.
+
+- TripAdvisor data: **4,871 attractions · 2,842 users**
+- **MAE 0.389** · **Precision@10 0.291**
+
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📱 EmoLearn
+**Educational Android app with AI**
+
+Adapts learning content with a **Hugging Face** model and **ChatGPT API** content.
+
+- Offline + online persistence: **SQLite + Firebase Realtime DB**
+
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏨 AlloBaba
+**Booking management platform**
+
+Reservations for **apartments & vehicles**.
+
+- Spring Boot REST API + responsive Angular UI
+- MySQL schema design · **Cloudinary** media
+
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
+
+## 💼 &nbsp;Experience
+
+```mermaid
+timeline
+    title 🧭 Professional Journey
+    2024 : AlloBaba : Full-Stack Developer (Bachelor's internship)
+    2025 : Zynerator : Backend & AI Integration (May – Jun)
+         : Stryve : Full-Stack & AI Integration (Jul – Sep)
+    2026 : FSTG : Master's internship — MLOps Platform (Feb – Jun)
+```
+
+<details open>
+<summary><b>🔹 FSTG · Computer Science Dept.</b> — <i>Master's Intern (PFE), Full-Stack & MLOps</i> · Feb – Jun 2026 · Marrakech</summary>
+<br/>
+
+- Built an MLOps platform: ML project analysis, testing, artifact generation, deployment, monitoring
+- Async multi-agent orchestration with **Kafka** (7 workers, DLQ, exponential backoff)
+- Local **LLM agent** (Ollama / Qwen2.5-Coder) with an 8-axis analysis engine
+- **Next.js 16 / TypeScript** dashboard · **FastAPI** · **Keycloak** · **PostgreSQL** · **MinIO**
+- Multi-stage Dockerfiles, **Helm/Kubernetes**, CI/CD, **Prometheus & Grafana**
+
+</details>
+
+<details>
+<summary><b>🔹 Stryve</b> — <i>Full-Stack Developer & AI Integration</i> · Jul – Sep 2025 · Remote</summary>
+<br/>
+
+- Contributed to a SaaS platform for building generative-AI chatbots
+- Helped design a **RAG** architecture with **LangChain + FAISS**
+- Built front-end features and **FastAPI / Laravel** services via REST APIs
+- Containerization, **AWS (EC2, S3, Bedrock)** deployment, **GitHub Actions** CI/CD
+
+</details>
+
+<details>
+<summary><b>🔹 Zynerator</b> — <i>Backend Developer & AI Integration</i> · May – Jun 2025 · Remote</summary>
+<br/>
+
+- Contributed to an **AI agent** that analyzes and modifies generated code with local **Ollama** models
+- Integrated **Spring Boot** services with **Angular / React** in an automated project-generation pipeline
+- Improved API response handling and communication between components
+
+</details>
+
+<details>
+<summary><b>🔹 AlloBaba</b> — <i>Full-Stack Developer (Bachelor's internship)</i> · Apr – Jun 2024 · Marrakech</summary>
+<br/>
+
+- Reservation web app (apartments & vehicles): **Spring Boot** API + **Angular** UI
+- **MySQL** relational schema · **Cloudinary** media management · **Agile/Scrum**
+
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
+
+## 📊 &nbsp;GitHub Analytics
+
+<div align="center">
+
+<img height="185" src="https://github-readme-stats.vercel.app/api?username=ismailchafai&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=C9D1D9&ring_color=F43F5E" alt="Stats" />
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailchafai&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=ismailchafai&hide_border=true&background=0D1117&ring=7C3AED&fire=F43F5E&currStreakLabel=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="Streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ismailchafai&bg_color=0D1117&color=00D9FF&line=7C3AED&point=F43F5E&area=true&area_color=7C3AED&title_color=00D9FF&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=ismailchafai&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="Trophies" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ismailchafai/ismailchafai/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ismailchafai/ismailchafai/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ismailchafai/ismailchafai/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
+
+## 🎓 &nbsp;Education
+
+| Period | Degree | Institution |
+|:--:|:--|:--|
+| 🎓 **2024 – 2026** | Master in Artificial Intelligence & Software Engineering (IA2I) | FSTG Marrakech |
+| 🎓 **2023 – 2024** | Bachelor in Distributed Information Systems (SIR) | FSTG Marrakech |
+| 🎓 **2021 – 2023** | DEUST in Mathematics & Computer Science | FSTG Marrakech |
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:F43F5E&height=3" alt="divider" />
+
+## 📫 &nbsp;Let's Connect
+
+<div align="center">
+
+**Open to Full-Stack, AI Engineering and MLOps opportunities, plus collaborations and interesting projects.**
+
+<br/>
+
+<a href="mailto:ismailchafai7@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A7_Email_me-F43F5E?style=for-the-badge&labelColor=0D1117" /></a>
+<a href="https://linkedin.com/in/chafaiismail"><img src="https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-0A66C2?style=for-the-badge&labelColor=0D1117" /></a>
+<a href="https://chafaiismail.netlify.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-00D9FF?style=for-the-badge&labelColor=0D1117" /></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=7C3AED&center=true&vCenter=true&width=620&lines=%22Building+intelligent+systems+that+scale.%22;Thanks+for+stopping+by+%E2%9C%A8" alt="Footer typing" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F43F5E,50:7C3AED,100:00D9FF&height=130&section=footer&animation=twinkling" alt="Footer" />
 
 </div>
